@@ -142,20 +142,32 @@ If you are in the `race_stack` docker environment, this should already be set up
 # Citing
 If you found our work helpful in your research, we would appreciate if you cite it as follows:
 ```
-@misc{lim2024robustness,
-      title={Robustness Evaluation of Localization Techniques for Autonomous Racing}, 
-      author={Tian Yi Lim and Edoardo Ghignone and Nicolas Baumann and Michele Magno},
-      year={2024},
-      eprint={2401.07658},
+@inproceedings{lim2024robustness,
+  author={Lim, Tian Yi and Ghignone, Edoardo and Baumann, Nicolas and Magno, Michele},
+  booktitle={2024 Design, Automation & Test in Europe Conference & Exhibition (DATE)}, 
+  title={Robustness Evaluation of Localization Techniques for Autonomous Racing}, 
+  year={2024},
+  volume={},
+  number={},
+  pages={1-2},
+  keywords={Location awareness;Computers;Simultaneous localization and mapping;Computational modeling;Graphics processing units;Filtering algorithms;Benchmark testing;Autonomous Racing;Localization;Particle Filter;Monte Carlo Localization;SLAM;Robustness},
+  doi={10.23919/DATE58400.2024.10546662}
 }
 ```
 and if the full race stack, available [here](https://github.com/ForzaETH/race_stack), was also helpful, please cite it as:
 ```
-@misc{baumann2024forzaeth,
-      title={ForzaETH Race Stack - Scaled Autonomous Head-to-Head Racing on Fully Commercial off-the-Shelf Hardware}, 
-      author={Nicolas Baumann and Edoardo Ghignone and Jonas Kühne and Niklas Bastuck and Jonathan Becker and Nadine Imholz and Tobias Kränzlin and Tian Yi Lim and Michael Lötscher and Luca Schwarzenbach and Luca Tognoni and Christian Vogt and Andrea Carron and Michele Magno},
-      year={2024},
-      eprint={2403.11784}
+@article{baumann2024forzaeth,
+  author = {Baumann, Nicolas and Ghignone, Edoardo and Kühne, Jonas and Bastuck, Niklas and Becker, Jonathan and Imholz, Nadine and Kränzlin, Tobias and Lim, Tian Yi and Lötscher, Michael and Schwarzenbach, Luca and Tognoni, Luca and Vogt, Christian and Carron, Andrea and Magno, Michele},
+  title = {ForzaETH Race Stack—Scaled Autonomous Head-to-Head Racing on Fully Commercial Off-the-Shelf Hardware},
+  journal = {Journal of Field Robotics},
+  volume = {42},
+  number = {4},
+  pages = {1037-1079},
+  keywords = {autonomous driving, autonomous racing, motion control, open source software, path planning, robotic perception, state estimation},
+  doi = {https://doi.org/10.1002/rob.22429},
+  url = {https://onlinelibrary.wiley.com/doi/abs/10.1002/rob.22429},
+  eprint = {https://onlinelibrary.wiley.com/doi/pdf/10.1002/rob.22429},
+  year = {2025}
 }
 ```
 
